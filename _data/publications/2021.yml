@@ -66,3 +66,9 @@
   links:
     online: "https://aclanthology.org/2021.crac-1.6/"
     pdf: "https://aclanthology.org/2021.crac-1.6.pdf"
+
+- authors: "Robin Manhaeve, Giuseppe Marra, Thomas Demeester, Sebastijan Dumančić, Angelika Kimmig, Luc De Raedt"
+  title: "Neuro-symbolic AI = neural + logical + probabilistic AI"
+  venue: "Chapter 7 in: Neuro-symbolic artificial intelligence: the state of the art, Frontiers in Artificial Intelligence and Applications 342: 173-191, IOS Press"
+  links:
+    online: "http://dx.doi.org/10.3233/FAIA210354"

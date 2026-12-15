@@ -25,7 +25,7 @@
     online: "https://aclanthology.org/2022.nlperspectives-1.9/"
     pdf: "https://aclanthology.org/2022.nlperspectives-1.9.pdf"
 
-- authors: "Jens-Joris Decorte, Jeroen Van Hautte, Johannes Deleu, Chris Develder, T. Demeester"
+- authors: "Jens-Joris Decorte, Jeroen Van Hautte, Johannes Deleu, Chris Develder, Thomas Demeester"
   title: "Design of negative sampling strategies for distantly supervised skill extraction"
   venue: "Proc. 2nd Workshop Recomm. Sys. Hum. Resour. at RecSys 2022 (RecSys in HR 2022)"
   links:

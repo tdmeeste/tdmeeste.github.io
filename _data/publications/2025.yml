@@ -15,6 +15,7 @@
 - authors: "Stijn Van Ruymbeke, Aruna Audenaert, Henri Arno, Tibe Habils, Joke Baeck, Klaas Mulier, Thomas Demeester"
   title: "Leveraging Artificial Intelligence as a Decision Support System in Belgian Commercial Courts"
   venue: "Proceedings of the 20th International Conference on Artificial Intelligence and Law (ICAIL 2025)"
+  note: "(extended abstract)"
   links:
     online: "https://doi.org/10.1145/3769126.3769232"
 
@@ -63,7 +64,28 @@
   venue: "IEEE Transactions on Affective Computing 16(1): 223–236"
   a1: true
   links:
-    online: "https://doi.org/10.1109/TAFFC.2024.3428704"  
+    online: "https://doi.org/10.1109/TAFFC.2024.3428704"
+
+- authors: "Isabelle Dehaene, Johan Steen, Koenraad Smets, Kristien Roelens, Kris De Coen, Caroline Van Holsbeke, Gilles Vandewiele, Johan Decruyenaere, Thomas Demeester"
+  title: "Hidden risks for selection bias in prognostic models: insights from time-to-delivery modeling in patients admitted for threatened preterm birth"
+  venue: "European Journal of Obstetrics & Gynecology and Reproductive Biology"
+  a1: true
+
+- authors: "Joke Baeck, Henri Arno, Stijn Van Ruymbeke, Aruna Audenaert, Tibe Habils, Klaas Mulier, Thomas Demeester"
+  title: "Developing an AI Model for the Detection of Financially Distressed Companies by Belgian Commercial Courts"
+  venue: "European Insolvency and Restructuring Journal"
+  links:
+    online: "https://eirjournal.com/article/view/23613"
+
+- authors: "Joachim De Baer, A. Seza Doğruöz, Thomas Demeester, Chris Develder"
+  title: "Single- vs. dual-prompt dialogue generation with LLMs for job interviews in human resources"
+  venue: "Proc. Fourth Workshop on Generation, Evaluation and Metrics (GEM²) at ACL 2025"
+  links:
+    online: "https://aclanthology.org/2025.gem-1.74/"
+
+- authors: "Paloma Rabaey, Henri Arno, Stefan Heytens, Thomas Demeester"
+  title: "SynSUM – synthetic benchmark with structured and unstructured medical records"
+  venue: "GenAI4Health, Workshop on Large Language Models and Generative AI for Health at AAAI 2025"
 
 - authors: "Max Hallemeesch, Marija Pizurica, Paloma Rabaey, Olivier Gevaert, Thomas Demeester, Kathleen Marchal"
   title: "Prior knowledge injection into deep learning models predicting gene expression from whole slide images"

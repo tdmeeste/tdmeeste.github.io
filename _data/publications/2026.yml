@@ -1,9 +1,52 @@
-
-- authors: "Henri Arno, Thomas Demeester"
-  title: "Annotation-Assisted Learning of Treatment Policies From Multimodal Electronic Health Records"
-  venue: "Machine Learning for Healthcare (MLHC 2026)"
+- authors: "Stijn Van Ruymbeke, Joke Baeck, Klaas Mulier, Thomas Demeester"
+  title: "Artificial intelligence in the judiciary: a systematic literature review on the practical applications"
+  venue: "Information & Communications Technology Law, 1-33"
+  a1: true
   links:
-    pdf: "https://arxiv.org/abs/2507.20993"
+    pdf: "https://doi.org/10.1080/13600834.2026.2644818"
+
+- authors: "Alexander Decruyenaere, Christiaan Polet, Johan Decruyenaere, Heidelinde Dehaene, Paloma Rabaey, Thomas Demeester, Stijn Vansteelandt, Sylvie Rottey"
+  title: "Challenges of analyzing synthetic tabular data generated from 115 phase 3 oncology trials"
+  venue: "Scientific Reports"
+  a1: true
+  links:
+    online: "https://www.nature.com/articles/s41598-026-62212-z"
+
+- authors: "Stijn Van Ruymbeke, Joke Baeck, Klaas Mulier, Thomas Demeester"
+  title: "Developing AI-driven decision support for the proactive identification and evaluation of financially distressed companies by Belgian commercial courts"
+  venue: "International Transactions in Operational Research"
+  a1: true
+  links:
+    online: "https://doi.org/10.1111/itor.70267"
+
+- authors: "Géraldine Deberdt, Paloma Rabaey, Sam Van Damme, Laure-Ann Quenon, Peter Decat, Thomas Demeester"
+  title: "Using causal effect estimation to evaluate occupational stress factors during a weekend on-call shift among general practitioners in training"
+  venue: "BMC Primary Care 27(22), 2026"
+  a1: true
+  links:
+    online: "https://link.springer.com/article/10.1186/s12875-025-03140-1"
+    pdf: "https://doi.org/10.1186/s12875-025-03140-1"
+
+- authors: "Paloma Rabaey, Adrick Tench, Stefan Heytens, Thomas Demeester"
+  title: "Patient-level Information Extraction by Consistent Integration of Textual and Tabular Evidence with Bayesian Networks"
+  venue: "Applied Intelligence 56(8): 303"
+  a1: true
+  links:
+    pdf: "https://arxiv.org/abs/2511.17056"
+
+- authors: "Gianni Van De Velde, Cédric Goemaere, François Remy, Chris Develder, Thomas Demeester"
+  title: "Hybrid Speculative Decoding in RAG: When do the pros outweigh the cons?"
+  venue: "IEEE Access"
+  a1: true
+  links:
+    online: "https://ieeexplore.ieee.org/abstract/document/11707247/"
+
+- authors: "Johan Steen, Heidelinde Dehaene, Gilles Vandewiele, Kristien Roelens, Koenraad Smets, Johan Decruyenaere, Kris De Coen, Caroline Van Holsbeke, Thomas Demeester, Isabelle Dehaene"
+  title: "Hidden Risks for Selection Bias in Obstetric Prognostic Models due to Missing Outcome Information"
+  venue: "Paediatric and Perinatal Epidemiology"
+  a1: true
+  links:
+    online: "https://doi.org/10.1111/ppe.70222"
 
 - authors: "Henri Arno, Dennis Frauen, Emil Javurek, Thomas Demeester, Stefan Feuerriegel"
   title: "Rank-Learner: Orthogonal Ranking of Treatment Effects"
@@ -12,10 +55,11 @@
     pdf: "https://arxiv.org/pdf/2602.03517"
 
 - authors: "Cédric Goemaere, Gaspard Olivier, Rafal Bogacz, Thomas Demeester"
-  title: "ePC: Fast and Deep Predictive Coding for Digital Hardware"
+  title: "ePC: Fast and Deep Predictive Coding in Digital Simulation"
   venue: "Forty-Third International Conference on Machine Learning (ICML 2026)"
   links:
-    online: "https://arxiv.org/abs/2505.20137"
+    online: "https://icml.cc/virtual/2026/poster/60909"
+    pdf: "https://arxiv.org/abs/2505.20137"
 
 - authors: "Florian Handke, Dejan Stančević, Felix Koulischer, Thomas Demeester, Luca Ambrogioni"
   title: "The Entropic Signature of Class Speciation in Diffusion Models"
@@ -23,19 +67,30 @@
   links:
     online: "https://arxiv.org/abs/2602.09651"
 
-- authors: "Valentin Noske, Felix Koulischer, Kathleen Marchal, Thomas Demeester"
-  title: "pLM-Guided Inverse Folding for Antibody Sequence Design"
-  venue: "The 2026 workshop on Generative and Agentic AI for Biology"
+- authors: "Matthias De Lange, Warre Veys, Federico Retyk, Daniel Deniz, Warren Jouanneau, Mike Zhang, Aleksander Lukasz Bielinski, Emma Jouffroy, Nicole Clobes, Nina Baranowska, David Graus, Marc Palyart, Rabih Zbib, Dimitra Gkatzia, Thomas Demeester, Tijl De Bie, Toine Bogers, Jens-Joris Decorte, Jeroen Van Hautte"
+  title: "WorkRB: A Community-Driven Evaluation Framework for AI in the Work Domain"
+  venue: "Proc. 20th ACM Conference on Recommender Systems (RecSys 2026)"
   links:
-    pdf: "https://www.biorxiv.org/content/10.64898/2026.06.04.730089v1.full.pdf"
+    online: "https://doi.org/10.1145/3773078.3831737"
 
-- authors: "Géraldine Deberdt, Paloma Rabaey, Sam Van Damme, Laure-Ann Quenon, Peter Decat, Thomas Demeester"
-  title: "Using causal effect estimation to evaluate occupational stress factors during a weekend on-call shift among general practitioners in training"
-  venue: "BMC Primary Care 27(22), 2026"
+- authors: "Warre Veys, Matthias De Lange, Jens-Joris Decorte, Chris Develder, Thomas Demeester"
+  title: "Surface Matching in Skill Recommenders: Incomplete Evaluation Hides Simplicity Bias"
+  venue: "Proc. 20th ACM Conference on Recommender Systems (RecSys 2026), pp. 758-762"
   links:
-    online: "https://link.springer.com/article/10.1186/s12875-025-03140-1"
-    pdf: "https://doi.org/10.1186/s12875-025-03140-1"
-    
+    online: "https://doi.org/10.1145/3773078.3831842"
+
+- authors: "Alexandre Le Mercier, Chris Develder, Thomas Demeester"
+  title: "Hidden State Poisoning Attacks against Mamba-based Language Models"
+  venue: "Findings of the Association for Computational Linguistics: EMNLP 2026"
+  links:
+    pdf: "https://arxiv.org/abs/2601.01972"
+
+- authors: "Henri Arno, Thomas Demeester"
+  title: "Annotation-Assisted Learning of Treatment Policies From Multimodal Electronic Health Records"
+  venue: "Machine Learning for Healthcare (MLHC 2026)"
+  links:
+    pdf: "https://arxiv.org/abs/2507.20993"
+
 - authors: "Paloma Rabaey, Jong Hak Moon, Jung-Oh Lee, Min Gwan Kim, Hangyul Yoon, Thomas Demeester, Edward Choi"
   title: "Modeling Clinical Uncertainty in Radiology Reports: from Explicit Uncertainty Markers to Implicit Reasoning Pathways"
   venue: "Language Resources and Evaluation Conference (LREC 2026)"
@@ -43,27 +98,14 @@
     online: "https://lrec.elra.info/lrec2026-main-928"
     pdf: "https://arxiv.org/abs/2511.04506"
 
-
-- authors: "Paloma Rabaey, Adrick Tench, Stefan Heytens, Thomas Demeester"
-  title: "Patient-level Information Extraction by Consistent Integration of Textual and Tabular Evidence with Bayesian Networks"
-  venue: "Applied Intelligence (accepted)"
+- authors: "Valentin Noske, Felix Koulischer, Kathleen Marchal, Thomas Demeester"
+  title: "pLM-Guided Inverse Folding for Antibody Sequence Design"
+  venue: "The 2026 workshop on Generative and Agentic AI for Biology"
   links:
-    pdf: "https://arxiv.org/abs/2511.17056"
-
-- authors: "Alexandre Le Mercier, Chris Develder, Thomas Demeester"
-  title: "Hidden State Poisoning Attacks against Mamba-based Language Models"
-  venue: "CoRR (preprint)"
-  links:
-    pdf: "https://arxiv.org/abs/2601.01972"
+    pdf: "https://www.biorxiv.org/content/10.64898/2026.06.04.730089v1.full.pdf"
 
 - authors: "Adrick Tench, Thomas Demeester"
   title: "Dynamic Expert-Guided Model Averaging for Causal Discovery"
   venue: "CoRR (preprint)"
   links:
     pdf: "https://arxiv.org/abs/2601.16715"
-
-- authors: "Stijn Van Ruymbeke, Joke Baeck, Klaas Mulier, Thomas Demeester"
-  title: "Artificial intelligence in the judiciary: a systematic literature review on the practical applications"
-  venue: "Information & Communications Technology Law, 1-33"
-  links:
-    pdf: "https://doi.org/10.1080/13600834.2026.2644818"

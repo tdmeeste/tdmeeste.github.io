@@ -55,7 +55,7 @@
     online: "https://aclanthology.org/2023.mrl-1.5/"
     pdf: "https://aclanthology.org/2023.mrl-1.5.pdf"
 
-- authors: "Jens-Joris Decorte, Jeroen Van Haute, Johannes Deleu, Chris Develder, Thomas Demeester"
+- authors: "Jens-Joris Decorte, Jeroen Van Hautte, Johannes Deleu, Chris Develder, Thomas Demeester"
   title: "Career path prediction using resume representation learning and skill-based matching"
   venue: "Proc. 3rd Workshop Recomm. Syst. Human Resour. (RecSys in HR 2023) at ACM RecSys 2023"
   links:

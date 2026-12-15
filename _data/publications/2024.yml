@@ -89,12 +89,6 @@
   links:
     pdf: "https://arxiv.org/pdf/2409.15503"
 
-- authors: "Karel D'Oosterlinck, Winnie Xu, Chris Develder, Thomas Demeester, Amanpreet Singh, Christopher Potts, Douwe Kiela, Shikib Mehri"
-  title: "Anchored Preference Optimization and Contrastive Revisions: Addressing Underspecification in Alignment"
-  venue: "(under review)"
-  links:
-    pdf: "https://arxiv.org/abs/2408.06266"
-
 - authors: "Paloma Rabaey, Johannes Deleu, Stefan Heytens, Thomas Demeester"
   title: "Clinical Reasoning over Tabular Data and Text with Bayesian Networks"
   venue: "Artificial Intelligence in Medicine (AIME 2024)"
@@ -104,9 +98,23 @@
 - authors: "Eva Verhelst, Ruben Janssens, Thomas Demeester, Tony Belpaeme"
   title: "Adaptive Second Language Tutoring Using Generative AI and a Social Robot"
   venue: "Companion of the 2024 ACM/IEEE International Conference on Human-Robot Interaction"
+  links:
+    online: "https://doi.org/10.1145/3610978.3640559"
 
-- authors: "Wiedler, Jensen and Van den Herrewegen, Jarne and Tourwe, Tom and Demeester, Thomas and wyffels, Francis"
+- authors: "Jensen Wiedler, Jarne Van den Herrewegen, Tom Tourwé, Thomas Demeester, Francis wyffels"
   title: "Adapting multimodal foundation models for text-to-3D retrieval with domain-specific vocabulary"
   venue: "CV4Metaverse Workshop at European Conference of Computer Vision"
   links:
     pdf: "https://biblio.ugent.be/publication/01J9NZHXK7B6PDRAT7Y4C0W4XR/file/01J9R3ZGC5R140FQG30D4VMR08.pdf"
+
+- authors: "Karel D'Oosterlinck, Omar Khattab, François Remy, Thomas Demeester, Chris Develder, Christopher Potts"
+  title: "In-context learning for extreme multi-label classification"
+  venue: "CoRR (preprint)"
+  links:
+    pdf: "https://arxiv.org/abs/2401.12178"
+
+- authors: "Matthieu Meeus, Anthony Rathé, François Remy, Pieter Delobelle, Jens-Joris Decorte, Thomas Demeester"
+  title: "ChocoLlama: Lessons Learned From Teaching Llamas Dutch"
+  venue: "CoRR (preprint)"
+  links:
+    pdf: "https://arxiv.org/abs/2412.07633"
