@@ -1,0 +1,11 @@
+- authors: "Felix Koulischer, Gianni Van de Velde, François Remy, Chris Develder, Thomas Demeester"
+  title: "Online Class Posteriors for Interpretable and Controllable Discrete Diffusion"
+  venue: "The Fifteenth International Conference on Learning Representations (ICLR 2027)"
+  links:
+    online: "https://openreview.net/forum?id=UKXQRoxbh5"
+
+- authors: "Alexandre Le Mercier, Chris Develder, Thomas Demeester"
+  title: "Agent Collectives Should Not Detect Their Own Imposters: A Chess Case Study"
+  venue: "The Fifteenth International Conference on Learning Representations (ICLR 2027)"
+  links:
+    online: "https://openreview.net/forum?id=ee7Kr1z6jy"

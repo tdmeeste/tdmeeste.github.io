@@ -1144,4 +1144,9 @@
 	/* font-style: italic; /* /* Optional: remove or change as needed */
   }
 
-
+/* === News paragraph at the top of the bio === */
+  #bio .news {
+	padding: 1em 1.25em;
+	border-left: 3px solid #629DD1;
+	background: #f4f8fc;
+  }
